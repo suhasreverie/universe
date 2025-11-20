@@ -1,0 +1,145 @@
+[
+    {
+        "name": "Sun",
+        "radius": 696340,
+        "textureMap": "textures/sun.jpg",
+        "parent": null
+    },
+    {
+        "name": "Mercury",
+        "radius": 2439.7,
+        "orbitalRadius": 57900000,
+        "orbitalPeriod": 88,
+        "rotationPeriod": 1407.6,
+        "axialTilt": 0.03,
+        "textureMap": "textures/mercuty.jpg",
+        "parent": "Sun"
+    },
+    {
+        "name": "Venus",
+        "radius": 6051.8,
+        "orbitalRadius": 108200000,
+        "orbitalPeriod": 224.7,
+        "rotationPeriod": -5832.5,
+        "axialTilt": 177.4,
+        "textureMap": "textures/venus.jpg",
+        "parent": "Sun"
+    },
+    {
+        "name": "Earth",
+        "radius": 6371,
+        "orbitalRadius": 149600000,
+        "orbitalPeriod": 365.2,
+        "rotationPeriod": 23.9,
+        "axialTilt": 23.4,
+        "textureMap": "textures/earth.jpg",
+        "parent": "Sun",
+        "moons": [
+            {
+                "name": "Moon",
+                "radius": 1737.4,
+                "orbitalRadius": 384400,
+                "orbitalPeriod": 27.3,
+                "rotationPeriod": 27.3,
+                "axialTilt": 6.7,
+                "textureMap": "textures/moon.jpg",
+                "parent": "Earth"
+            }
+        ]
+    },
+    {
+        "name": "Mars",
+        "radius": 3389.5,
+        "orbitalRadius": 227900000,
+        "orbitalPeriod": 687,
+        "rotationPeriod": 24.6,
+        "axialTilt": 25.2,
+        "textureMap": "textures/mars.jpg",
+        "parent": "Sun"
+    },
+    {
+        "name": "Jupiter",
+        "radius": 69911,
+        "orbitalRadius": 778600000,
+        "orbitalPeriod": 4331,
+        "rotationPeriod": 9.9,
+        "axialTilt": 3.1,
+        "textureMap": "textures/jupiter.jpg",
+        "parent": "Sun",
+        "moons": [
+            {
+                "name": "Io",
+                "radius": 1821.6,
+                "orbitalRadius": 421700,
+                "orbitalPeriod": 1.77,
+                "parent": "Jupiter"
+            },
+            {
+                "name": "Europa",
+                "radius": 1560.8,
+                "orbitalRadius": 671034,
+                "orbitalPeriod": 3.55,
+                "parent": "Jupiter"
+            },
+            {
+                "name": "Ganymede",
+                "radius": 2631.2,
+                "orbitalRadius": 1070412,
+                "orbitalPeriod": 7.15,
+                "parent": "Jupiter"
+            },
+            {
+                "name": "Callisto",
+                "radius": 2410.3,
+                "orbitalRadius": 1882709,
+                "orbitalPeriod": 16.69,
+                "parent": "Jupiter"
+            }
+        ]
+    },
+    {
+        "name": "Saturn",
+        "radius": 58232,
+        "orbitalRadius": 1433500000,
+        "orbitalPeriod": 10747,
+        "rotationPeriod": 10.7,
+        "axialTilt": 26.7,
+        "textureMap": "textures/saturn.jpg",
+        "parent": "Sun",
+        "rings": {
+            "innerRadius": 66900,
+            "outerRadius": 140180,
+            "textureMap": "textures/saturn_rings.jpg"
+        }
+    },
+    {
+        "name": "Uranus",
+        "radius": 25362,
+        "orbitalRadius": 2872500000,
+        "orbitalPeriod": 30589,
+        "rotationPeriod": -17.2,
+        "axialTilt": 97.8,
+        "textureMap": "textures/uranus.jpg",
+        "parent": "Sun"
+    },
+    {
+        "name": "Neptune",
+        "radius": 24622,
+        "orbitalRadius": 4495100000,
+        "orbitalPeriod": 59800,
+        "rotationPeriod": 16.1,
+        "axialTilt": 28.3,
+        "textureMap": "textures/neptune.jpg",
+        "parent": "Sun"
+    },
+    {
+        "name": "Pluto",
+        "radius": 1188.3,
+        "orbitalRadius": 5906380000,
+        "orbitalPeriod": 90560,
+        "rotationPeriod": -153.3,
+        "axialTilt": 122.5,
+        "textureMap": "textures/pluto.jpg",
+        "parent": "Sun"
+    }
+]
