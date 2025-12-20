@@ -12,7 +12,7 @@
         "orbitalPeriod": 88,
         "rotationPeriod": 1407.6,
         "axialTilt": 0.03,
-        "textureMap": "textures/mercuty.jpg",
+        "textureMap": "textures/mercury.jpg",
         "parent": "Sun"
     },
     {
@@ -72,6 +72,7 @@
                 "radius": 1821.6,
                 "orbitalRadius": 421700,
                 "orbitalPeriod": 1.77,
+                "textureMap": "textures/io.png",
                 "parent": "Jupiter"
             },
             {
@@ -79,6 +80,7 @@
                 "radius": 1560.8,
                 "orbitalRadius": 671034,
                 "orbitalPeriod": 3.55,
+                "textureMap": "textures/europa.png",
                 "parent": "Jupiter"
             },
             {
@@ -86,6 +88,7 @@
                 "radius": 2631.2,
                 "orbitalRadius": 1070412,
                 "orbitalPeriod": 7.15,
+                "textureMap": "textures/ganymede.png",
                 "parent": "Jupiter"
             },
             {
@@ -93,6 +96,7 @@
                 "radius": 2410.3,
                 "orbitalRadius": 1882709,
                 "orbitalPeriod": 16.69,
+                "textureMap": "textures/callisto.png",
                 "parent": "Jupiter"
             }
         ]
