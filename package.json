@@ -1,0 +1,38 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suhasreverie/universe.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/suhasreverie/universe/issues"
+  },
+  "homepage": "https://github.com/suhasreverie/universe#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/three": "^0.182.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "playwright": "^1.57.0",
+    "prettier": "^3.7.4",
+    "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "three": "^0.182.0"
+  }
+}
